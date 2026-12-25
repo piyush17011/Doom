@@ -1,0 +1,8 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+android {
+  namespace "expo.modules.doomed"
+  defaultConfig { versionCode 1; versionName "1" }
+}
